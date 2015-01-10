@@ -1,1 +1,1 @@
-Welcome to the RASPA2 wiki!
+This is a collection of pages taken from the mofgen wiki that should be relevant to setting up a high-throughput python workflow.
