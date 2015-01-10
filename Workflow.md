@@ -1,4 +1,4 @@
-Mofgen was created with workflow in mind. It was written in a way to play well with other programs, enabling its use in (or exclusion from) larger *glue scripts*. Similar interfaces have been built for EQeq and RASPA, and mostly every third-party program (ie. openbabel, mongoDB) has been written to work with this approach.
+The RASPA2 wrapper was created with workflow in mind. It was written in a way to play well with other programs, enabling its use in (or exclusion from) larger *glue scripts*. Similar interfaces have been built for EQeq and mofgen, and mostly every third-party program (ie. openbabel, mongoDB) has been written to work with this approach.
 
 Talking about "workflow" and "interfaces" is really vague. To explain the meaning underlying these words, let's start with defining the key term here.
 
