@@ -29,7 +29,7 @@ An important aspect of coding is being able to reproduce results. This may seem 
 ![](http://www.iconattitude.com/icons/open_icon_library/apps/png/256/python2.5.png)
 ####Python
 
-The Python community is currently split into two versions: Python 2 and Python 3. Luckily, Mofgen can be run with both Python 2 and Python 3, and the package manager we will install can easily switch between versions. Try using Python 3 for every project, and only switch to Python 2 when necessary.
+The Python community is currently split into two versions: Python 2 and Python 3. Luckily, RASPA2 can be run with both Python 2 and Python 3, and the package manager we will install can easily switch between versions. Try using Python 3 for every project, and only switch to Python 2 when necessary.
 
 The package manager we will install is called "conda". To install:
 
