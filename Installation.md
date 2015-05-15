@@ -1,7 +1,7 @@
 If you use package managers, you can install RASPA2 with:
 
 ```
-pip install git+https://github.com/numat/RASPA2
+pip install RASPA2
 ```
 
 If you're unfamiliar with pip or package managers, read through the [For New Coders](https://github.com/numat/RASPA2/wiki/For-New-Coders) section.
