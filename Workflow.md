@@ -1,10 +1,10 @@
-The RASPA2 wrapper was created with workflow in mind. It was written in a way to play well with other programs, enabling its use in (or exclusion from) larger *glue scripts*. Similar interfaces have been built for EQeq and mofgen, and mostly every third-party program (ie. openbabel, mongoDB) has been written to work with this approach.
+The RASPA2 wrapper was created with workflow in mind. It was written in a way to play well with other programs, enabling its use in (or exclusion from) larger *glue scripts*. Similar interfaces have been built for other computational tools, and mostly every third-party program (ie. openbabel, mongoDB) has been written to work with this approach.
 
 Talking about "workflow" and "interfaces" is really vague. To explain the meaning underlying these words, let's start with defining the key term here.
 
 ##What is a glue script?
 
-Simply put, a glue script is a short script that "glues" together multiple software components. There are many benefits to this approach, which are easier to show than to explain. Let's use the following example: we have a non-P1 cif file. We want to create a cif file that EQeq accepts, run EQeq to get the charged cif format that RASPA accepts, and then use RASPA to get the helium void fraction.
+Simply put, a glue script is a short script that "glues" together multiple software components. There are many benefits to this approach, which are easier to show than to explain. Let's use the following example: we have a non-P1 cif file. We want to create a cif file that the charge algorithm EQeq accepts, run EQeq to get the charged cif format that RASPA accepts, and then use RASPA to get the helium void fraction.
 
 Here's the "conventional" way of doing this:
 
@@ -43,9 +43,9 @@ In the above case, the automation only serves to simplify an existing workflow. 
 
 ##Enabling complex workflows
 
-One of the motivations of the mofgen project was to create databases larger than the filesystem allows. As shown in the [databases](https://github.com/numat/mofgen/wiki/Databases) section of this wiki, mofgen solves this by using mongoDB. This comes with a wide range of features, but it forces a learning curve and breaks existing bash scripts. As the existing scripts were not written as glue, they're difficult to change and don't adapt easily to the ever-changing needs of computational projects.
+One of the motivations of writing the python bindings was to assist in creating databases larger than the filesystem allows. As shown in the [databases](https://github.com/numat/mofgen/wiki/Databases) section of this wiki, we solve this by using mongoDB. This comes with a wide range of features, but it forces a learning curve and breaks existing bash scripts. As the existing scripts were not written as glue, they're difficult to change and don't adapt easily to the ever-changing needs of computational projects.
 
-Using the glue script approach, we can easily work with a database. We can also easily work with cloud-based supercomputing (like Amazon ec2) or Northwestern's Quest cluster. Here's an example with a cloud supercomputer, used at NuMat.
+Using the glue script approach, we can easily work with a database. We can also easily work with cloud-based supercomputing (like Amazon ec2) or Northwestern's Quest cluster. Here's an example with a cloud supercomputer.
 
 ```python
 # Connect to database and get 3000 sample MOFs.
