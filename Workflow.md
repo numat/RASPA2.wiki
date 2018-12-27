@@ -2,7 +2,7 @@ The RASPA2 wrapper was created with workflow in mind. It was written in a way to
 
 Talking about "workflow" and "interfaces" is really vague. To explain the meaning underlying these words, let's start with defining the key term here.
 
-##What is a glue script?
+## What is a glue script?
 
 Simply put, a glue script is a short script that "glues" together multiple software components. There are many benefits to this approach, which are easier to show than to explain. Let's use the following example: we have a non-P1 cif file. We want to create a cif file that the charge algorithm EQeq accepts, run EQeq to get the charged cif format that RASPA accepts, and then use RASPA to get the helium void fraction.
 
@@ -41,7 +41,7 @@ If you're curious about why Python, here's an article by SciPy titled [Using Pyt
 
 In the above case, the automation only serves to simplify an existing workflow. However, the greatest power of glue scripts is not in saving time, but enabling workflows that were previously unimaginable. Let's go into a relevant example below.
 
-##Enabling complex workflows
+## Enabling complex workflows
 
 One of the motivations of writing the python bindings was to assist in creating databases larger than the filesystem allows. As shown in the [databases](https://github.com/numat/mofgen/wiki/Databases) section of this wiki, we solve this by using mongoDB. This comes with a wide range of features, but it forces a learning curve and breaks existing bash scripts. As the existing scripts were not written as glue, they're difficult to change and don't adapt easily to the ever-changing needs of computational projects.
 
@@ -73,7 +73,7 @@ for mof, uptake in zip(mofs, uptakes):
     db.mof.update({"_id": mof["_id"]}, {"$set": {"CH4": uptake}})
 ```
 
-##Interactive glue scripting
+## Interactive glue scripting
 
 The previous example stops the glue scripting at post-processing. This is fairly common in regular glue scripts, as no one wants their entire process to fail because the plotting part of their glue script broke. However, there is a solution. Scientists across the world have been working for years to create the ideal scientific glue-script workflow. Their project is called [IPython](http://ipython.org/), and its notebook feature is perfect for our computational needs. To set up IPython and get sample scripts, run the following:
 
